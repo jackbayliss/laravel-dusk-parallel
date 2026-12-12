@@ -18,7 +18,7 @@ The common workaround is splitting tests across multiple CI runners — but that
 
 ## Requirements
 
-- PHP 8.1+
+- PHP 8.2+
 - Laravel 10+
 - Laravel Dusk 8+
 - [ParaTest](https://github.com/paratestphp/paratest) (`brianium/paratest`)
